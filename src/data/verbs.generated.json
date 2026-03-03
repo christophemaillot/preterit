@@ -1,0 +1,804 @@
+{
+  "scannedAt": "2026-03-02T19:05:26.158Z",
+  "sourceDirectory": "docs",
+  "filesScanned": [
+    "docs/PXL_20260223_194924392.jpg",
+    "docs/PXL_20260223_194932157.jpg",
+    "docs/PXL_20260223_194937506.jpg"
+  ],
+  "detectedVerbCount": 26,
+  "usedFallbackList": true,
+  "verbCount": 85,
+  "verbs": [
+    {
+      "id": "be__was_were__been",
+      "base": "be",
+      "past": "was/were",
+      "participle": "been",
+      "french": [
+        "etre"
+      ]
+    },
+    {
+      "id": "do__did__done",
+      "base": "do",
+      "past": "did",
+      "participle": "done",
+      "french": [
+        "faire"
+      ]
+    },
+    {
+      "id": "make__made__made",
+      "base": "make",
+      "past": "made",
+      "participle": "made",
+      "french": [
+        "faire",
+        "fabriquer"
+      ]
+    },
+    {
+      "id": "go__went__gone",
+      "base": "go",
+      "past": "went",
+      "participle": "gone",
+      "french": [
+        "aller"
+      ]
+    },
+    {
+      "id": "get__got__got",
+      "base": "get",
+      "past": "got",
+      "participle": "got",
+      "french": [
+        "avoir",
+        "obtenir"
+      ]
+    },
+    {
+      "id": "cut__cut__cut",
+      "base": "cut",
+      "past": "cut",
+      "participle": "cut",
+      "french": [
+        "couper"
+      ]
+    },
+    {
+      "id": "bet__bet__bet",
+      "base": "bet",
+      "past": "bet",
+      "participle": "bet",
+      "french": [
+        "parier"
+      ]
+    },
+    {
+      "id": "let__let__let",
+      "base": "let",
+      "past": "let",
+      "participle": "let",
+      "french": [
+        "laisser",
+        "permettre"
+      ]
+    },
+    {
+      "id": "hurt__hurt__hurt",
+      "base": "hurt",
+      "past": "hurt",
+      "participle": "hurt",
+      "french": [
+        "blesser",
+        "faire mal"
+      ]
+    },
+    {
+      "id": "put__put__put",
+      "base": "put",
+      "past": "put",
+      "participle": "put",
+      "french": [
+        "mettre",
+        "poser"
+      ]
+    },
+    {
+      "id": "shut__shut__shut",
+      "base": "shut",
+      "past": "shut",
+      "participle": "shut",
+      "french": [
+        "fermer"
+      ]
+    },
+    {
+      "id": "burst__burst__burst",
+      "base": "burst",
+      "past": "burst",
+      "participle": "burst",
+      "french": [
+        "eclater"
+      ]
+    },
+    {
+      "id": "hit__hit__hit",
+      "base": "hit",
+      "past": "hit",
+      "participle": "hit",
+      "french": [
+        "frapper",
+        "percuter"
+      ]
+    },
+    {
+      "id": "cost__cost__cost",
+      "base": "cost",
+      "past": "cost",
+      "participle": "cost",
+      "french": [
+        "couter"
+      ]
+    },
+    {
+      "id": "read__read__read",
+      "base": "read",
+      "past": "read",
+      "participle": "read",
+      "french": [
+        "lire"
+      ]
+    },
+    {
+      "id": "spend__spent__spent",
+      "base": "spend",
+      "past": "spent",
+      "participle": "spent",
+      "french": [
+        "passer du temps",
+        "depenser"
+      ]
+    },
+    {
+      "id": "learn__learnt__learnt",
+      "base": "learn",
+      "past": "learnt",
+      "participle": "learnt",
+      "french": [
+        "apprendre"
+      ]
+    },
+    {
+      "id": "shoot__shot__shot",
+      "base": "shoot",
+      "past": "shot",
+      "participle": "shot",
+      "french": [
+        "tirer",
+        "marquer"
+      ]
+    },
+    {
+      "id": "lose__lost__lost",
+      "base": "lose",
+      "past": "lost",
+      "participle": "lost",
+      "french": [
+        "perdre"
+      ]
+    },
+    {
+      "id": "sit__sat__sat",
+      "base": "sit",
+      "past": "sat",
+      "participle": "sat",
+      "french": [
+        "s asseoir"
+      ]
+    },
+    {
+      "id": "understand__understood__understood",
+      "base": "understand",
+      "past": "understood",
+      "participle": "understood",
+      "french": [
+        "comprendre"
+      ]
+    },
+    {
+      "id": "win__won__won",
+      "base": "win",
+      "past": "won",
+      "participle": "won",
+      "french": [
+        "gagner"
+      ]
+    },
+    {
+      "id": "fight__fought__fought",
+      "base": "fight",
+      "past": "fought",
+      "participle": "fought",
+      "french": [
+        "se battre",
+        "combattre"
+      ]
+    },
+    {
+      "id": "think__thought__thought",
+      "base": "think",
+      "past": "thought",
+      "participle": "thought",
+      "french": [
+        "penser",
+        "reflechir"
+      ]
+    },
+    {
+      "id": "teach__taught__taught",
+      "base": "teach",
+      "past": "taught",
+      "participle": "taught",
+      "french": [
+        "enseigner"
+      ]
+    },
+    {
+      "id": "sleep__slept__slept",
+      "base": "sleep",
+      "past": "slept",
+      "participle": "slept",
+      "french": [
+        "dormir"
+      ]
+    },
+    {
+      "id": "mean__meant__meant",
+      "base": "mean",
+      "past": "meant",
+      "participle": "meant",
+      "french": [
+        "signifier",
+        "vouloir dire"
+      ]
+    },
+    {
+      "id": "leave__left__left",
+      "base": "leave",
+      "past": "left",
+      "participle": "left",
+      "french": [
+        "quitter",
+        "laisser",
+        "partir"
+      ]
+    },
+    {
+      "id": "catch__caught__caught",
+      "base": "catch",
+      "past": "caught",
+      "participle": "caught",
+      "french": [
+        "attraper"
+      ]
+    },
+    {
+      "id": "eat__ate__eaten",
+      "base": "eat",
+      "past": "ate",
+      "participle": "eaten",
+      "french": [
+        "manger"
+      ]
+    },
+    {
+      "id": "beat__beat__beaten",
+      "base": "beat",
+      "past": "beat",
+      "participle": "beaten",
+      "french": [
+        "frapper",
+        "battre"
+      ]
+    },
+    {
+      "id": "bite__bit__bitten",
+      "base": "bite",
+      "past": "bit",
+      "participle": "bitten",
+      "french": [
+        "mordre"
+      ]
+    },
+    {
+      "id": "choose__chose__chosen",
+      "base": "choose",
+      "past": "chose",
+      "participle": "chosen",
+      "french": [
+        "choisir"
+      ]
+    },
+    {
+      "id": "drive__drove__driven",
+      "base": "drive",
+      "past": "drove",
+      "participle": "driven",
+      "french": [
+        "conduire"
+      ]
+    },
+    {
+      "id": "fall__fell__fallen",
+      "base": "fall",
+      "past": "fell",
+      "participle": "fallen",
+      "french": [
+        "tomber"
+      ]
+    },
+    {
+      "id": "forbid__forbade__forbidden",
+      "base": "forbid",
+      "past": "forbade",
+      "participle": "forbidden",
+      "french": [
+        "interdire"
+      ]
+    },
+    {
+      "id": "forget__forgot__forgotten",
+      "base": "forget",
+      "past": "forgot",
+      "participle": "forgotten",
+      "french": [
+        "oublier"
+      ]
+    },
+    {
+      "id": "forgive__forgave__forgiven",
+      "base": "forgive",
+      "past": "forgave",
+      "participle": "forgiven",
+      "french": [
+        "pardonner"
+      ]
+    },
+    {
+      "id": "freeze__froze__frozen",
+      "base": "freeze",
+      "past": "froze",
+      "participle": "frozen",
+      "french": [
+        "geler"
+      ]
+    },
+    {
+      "id": "give__gave__given",
+      "base": "give",
+      "past": "gave",
+      "participle": "given",
+      "french": [
+        "donner"
+      ]
+    },
+    {
+      "id": "hide__hid__hidden",
+      "base": "hide",
+      "past": "hid",
+      "participle": "hidden",
+      "french": [
+        "cacher",
+        "se cacher"
+      ]
+    },
+    {
+      "id": "speak__spoke__spoken",
+      "base": "speak",
+      "past": "spoke",
+      "participle": "spoken",
+      "french": [
+        "parler"
+      ]
+    },
+    {
+      "id": "steal__stole__stolen",
+      "base": "steal",
+      "past": "stole",
+      "participle": "stolen",
+      "french": [
+        "voler",
+        "derober"
+      ]
+    },
+    {
+      "id": "ride__rode__ridden",
+      "base": "ride",
+      "past": "rode",
+      "participle": "ridden",
+      "french": [
+        "faire du cheval"
+      ]
+    },
+    {
+      "id": "write__wrote__written",
+      "base": "write",
+      "past": "wrote",
+      "participle": "written",
+      "french": [
+        "ecrire"
+      ]
+    },
+    {
+      "id": "begin__began__begun",
+      "base": "begin",
+      "past": "began",
+      "participle": "begun",
+      "french": [
+        "commencer"
+      ]
+    },
+    {
+      "id": "drink__drank__drunk",
+      "base": "drink",
+      "past": "drank",
+      "participle": "drunk",
+      "french": [
+        "boire"
+      ]
+    },
+    {
+      "id": "ring__rang__rung",
+      "base": "ring",
+      "past": "rang",
+      "participle": "rung",
+      "french": [
+        "sonner"
+      ]
+    },
+    {
+      "id": "sing__sang__sung",
+      "base": "sing",
+      "past": "sang",
+      "participle": "sung",
+      "french": [
+        "chanter"
+      ]
+    },
+    {
+      "id": "bear__bore__born",
+      "base": "bear",
+      "past": "bore",
+      "participle": "born",
+      "french": [
+        "supporter",
+        "mettre au monde"
+      ]
+    },
+    {
+      "id": "swear__swore__sworn",
+      "base": "swear",
+      "past": "swore",
+      "participle": "sworn",
+      "french": [
+        "jurer"
+      ]
+    },
+    {
+      "id": "tear__tore__torn",
+      "base": "tear",
+      "past": "tore",
+      "participle": "torn",
+      "french": [
+        "dechirer"
+      ]
+    },
+    {
+      "id": "wear__wore__worn",
+      "base": "wear",
+      "past": "wore",
+      "participle": "worn",
+      "french": [
+        "porter des vetements"
+      ]
+    },
+    {
+      "id": "draw__drew__drawn",
+      "base": "draw",
+      "past": "drew",
+      "participle": "drawn",
+      "french": [
+        "dessiner"
+      ]
+    },
+    {
+      "id": "blow__blew__blown",
+      "base": "blow",
+      "past": "blew",
+      "participle": "blown",
+      "french": [
+        "souffler"
+      ]
+    },
+    {
+      "id": "fly__flew__flown",
+      "base": "fly",
+      "past": "flew",
+      "participle": "flown",
+      "french": [
+        "voler",
+        "dans les airs"
+      ]
+    },
+    {
+      "id": "grow__grew__grown",
+      "base": "grow",
+      "past": "grew",
+      "participle": "grown",
+      "french": [
+        "grandir",
+        "pousser",
+        "cultiver"
+      ]
+    },
+    {
+      "id": "know__knew__known",
+      "base": "know",
+      "past": "knew",
+      "participle": "known",
+      "french": [
+        "savoir",
+        "connaitre"
+      ]
+    },
+    {
+      "id": "throw__threw__thrown",
+      "base": "throw",
+      "past": "threw",
+      "participle": "thrown",
+      "french": [
+        "jeter",
+        "lancer"
+      ]
+    },
+    {
+      "id": "have__had__had",
+      "base": "have",
+      "past": "had",
+      "participle": "had",
+      "french": [
+        "avoir"
+      ]
+    },
+    {
+      "id": "burn__burnt__burnt",
+      "base": "burn",
+      "past": "burnt",
+      "participle": "burnt",
+      "french": [
+        "bruler"
+      ]
+    },
+    {
+      "id": "build__built__built",
+      "base": "build",
+      "past": "built",
+      "participle": "built",
+      "french": [
+        "construire"
+      ]
+    },
+    {
+      "id": "send__sent__sent",
+      "base": "send",
+      "past": "sent",
+      "participle": "sent",
+      "french": [
+        "envoyer"
+      ]
+    },
+    {
+      "id": "lend__lent__lent",
+      "base": "lend",
+      "past": "lent",
+      "participle": "lent",
+      "french": [
+        "preter"
+      ]
+    },
+    {
+      "id": "find__found__found",
+      "base": "find",
+      "past": "found",
+      "participle": "found",
+      "french": [
+        "trouver"
+      ]
+    },
+    {
+      "id": "hear__heard__heard",
+      "base": "hear",
+      "past": "heard",
+      "participle": "heard",
+      "french": [
+        "entendre"
+      ]
+    },
+    {
+      "id": "pay__paid__paid",
+      "base": "pay",
+      "past": "paid",
+      "participle": "paid",
+      "french": [
+        "payer"
+      ]
+    },
+    {
+      "id": "say__said__said",
+      "base": "say",
+      "past": "said",
+      "participle": "said",
+      "french": [
+        "dire"
+      ]
+    },
+    {
+      "id": "sell__sold__sold",
+      "base": "sell",
+      "past": "sold",
+      "participle": "sold",
+      "french": [
+        "vendre"
+      ]
+    },
+    {
+      "id": "tell__told__told",
+      "base": "tell",
+      "past": "told",
+      "participle": "told",
+      "french": [
+        "dire",
+        "raconter"
+      ]
+    },
+    {
+      "id": "stand__stood__stood",
+      "base": "stand",
+      "past": "stood",
+      "participle": "stood",
+      "french": [
+        "se tenir debout"
+      ]
+    },
+    {
+      "id": "buy__bought__bought",
+      "base": "buy",
+      "past": "bought",
+      "participle": "bought",
+      "french": [
+        "acheter"
+      ]
+    },
+    {
+      "id": "bring__brought__brought",
+      "base": "bring",
+      "past": "brought",
+      "participle": "brought",
+      "french": [
+        "apporter"
+      ]
+    },
+    {
+      "id": "bleed__bled__bled",
+      "base": "bleed",
+      "past": "bled",
+      "participle": "bled",
+      "french": [
+        "saigner"
+      ]
+    },
+    {
+      "id": "feed__fed__fed",
+      "base": "feed",
+      "past": "fed",
+      "participle": "fed",
+      "french": [
+        "nourrir"
+      ]
+    },
+    {
+      "id": "feel__felt__felt",
+      "base": "feel",
+      "past": "felt",
+      "participle": "felt",
+      "french": [
+        "ressentir",
+        "sentir"
+      ]
+    },
+    {
+      "id": "keep__kept__kept",
+      "base": "keep",
+      "past": "kept",
+      "participle": "kept",
+      "french": [
+        "garder"
+      ]
+    },
+    {
+      "id": "meet__met__met",
+      "base": "meet",
+      "past": "met",
+      "participle": "met",
+      "french": [
+        "rencontrer"
+      ]
+    },
+    {
+      "id": "dream__dreamt__dreamt",
+      "base": "dream",
+      "past": "dreamt",
+      "participle": "dreamt",
+      "french": [
+        "rever"
+      ]
+    },
+    {
+      "id": "lead__led__led",
+      "base": "lead",
+      "past": "led",
+      "participle": "led",
+      "french": [
+        "mener",
+        "diriger"
+      ]
+    },
+    {
+      "id": "become__became__become",
+      "base": "become",
+      "past": "became",
+      "participle": "become",
+      "french": [
+        "devenir"
+      ]
+    },
+    {
+      "id": "come__came__come",
+      "base": "come",
+      "past": "came",
+      "participle": "come",
+      "french": [
+        "venir"
+      ]
+    },
+    {
+      "id": "overcome__overcame__overcome",
+      "base": "overcome",
+      "past": "overcame",
+      "participle": "overcome",
+      "french": [
+        "surmonter"
+      ]
+    },
+    {
+      "id": "run__ran__run",
+      "base": "run",
+      "past": "ran",
+      "participle": "run",
+      "french": [
+        "courir"
+      ]
+    },
+    {
+      "id": "swim__swam__swum",
+      "base": "swim",
+      "past": "swam",
+      "participle": "swum",
+      "french": [
+        "nager"
+      ]
+    }
+  ]
+}
